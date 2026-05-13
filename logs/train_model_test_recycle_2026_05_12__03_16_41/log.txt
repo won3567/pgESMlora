@@ -1,0 +1,13 @@
+[2026-05-12 03:16:41,119::test_recycle::INFO] Namespace(config='./configs/train_model.yml', device='cuda:0', logdir='./logs', strict_load=False)
+[2026-05-12 03:16:41,120::test_recycle::INFO] {'model': {'hidden_channels': 128, 'checkpoint': './checkpoints/checkpoint.pt', 'orig_data_path': './data/crossdocked_v1.1_rmsd1.0', 'pocket10_path': './data/crossdocked_v1.1_rmsd1.0_pocket10', 'encoder': {'name': 'GET', 'hidden_channels': 128, 'edge_channels': 64, 'key_channels': 128, 'num_heads': 4, 'num_interactions': 6, 'cutoff': 10.0, 'knn': 8, 'num_filters': 128, 'd_model': 128, 'esm': 'esm0'}}, 'train': {'multi_gpu': False, 'seed': 2024, 'batch_size': 2, 'num_workers': 4, 'max_iters': 300000, 'warm_up': 5000, 'val_freq': 10000, 'max_grad_norm': 400, 'optimizer': {'type': 'adam', 'lr': 0.0001, 'weight_decay': 0, 'beta1': 0.99, 'beta2': 0.999}, 'scheduler': {'type': 'plateau', 'factor': 0.6, 'patience': 5, 'min_lr': 1e-05}}, 'dataset': {'name': 'pl', 'path': './data/crossdocked_pocket10', 'split': './data/crossdocked_pocket10/split.pt'}}
+[2026-05-12 03:16:48,671::test_recycle::INFO] Loading dataset...
+[2026-05-12 03:16:48,682::test_recycle::INFO] Building model and loading checkpoint...
+[2026-05-12 03:17:03,280::test_recycle::WARNING] load_state_dict(strict=False): 忽略 17 个 checkpoint 中当前模型没有的键（encoder.esm 模式 / 不同 ESM 头）
+[2026-05-12 03:17:03,280::test_recycle::WARNING]   unexpected: esmadapter.layers.32.structural_adapter_attn.layer.k_proj.weight
+[2026-05-12 03:17:03,280::test_recycle::WARNING]   unexpected: esmadapter.layers.32.structural_adapter_attn.layer.k_proj.bias
+[2026-05-12 03:17:03,280::test_recycle::WARNING]   unexpected: esmadapter.layers.32.structural_adapter_attn.layer.v_proj.weight
+[2026-05-12 03:17:03,280::test_recycle::WARNING]   unexpected: esmadapter.layers.32.structural_adapter_attn.layer.v_proj.bias
+[2026-05-12 03:17:03,280::test_recycle::WARNING]   unexpected: esmadapter.layers.32.structural_adapter_attn.layer.q_proj.weight
+[2026-05-12 03:17:03,280::test_recycle::WARNING]   ...
+[2026-05-12 03:18:22,011::test_recycle::INFO] [Validate] step 00000 | Loss 3.820973 | AAR 0.345984 | RMSD 1.495065
+[2026-05-12 03:18:22,013::test_recycle::INFO] Done.

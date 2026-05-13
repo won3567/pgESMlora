@@ -1,0 +1,30 @@
+# LoRA fine-tune ESM2 on pocket masked LM (train split from split.pt).
+dataset:
+  name: pl
+  path: ./data/crossdocked_pocket10
+  split: ./data/crossdocked_pocket10/split.pt
+
+train:
+  seed: 2024
+  batch_size: 2
+  num_workers: 4
+  max_steps: 20000
+  log_interval: 100
+  val_interval: 500
+  lr: 2.0e-4
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  device: cuda:0
+  logdir: ./logs
+
+esm:
+  hub_name: esm2_t33_650M_UR50D
+  lora_rank: 8
+  lora_alpha: 16.0
+  lora_targets:
+    - q_proj
+    - v_proj
+  # null = all transformer layers
+  lora_layer_indices: null
+  train_lm_head: true
+  ckpt_path: null

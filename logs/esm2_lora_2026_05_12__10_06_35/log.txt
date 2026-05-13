@@ -1,0 +1,184 @@
+[2026-05-12 10:06:35,846::esm2_lora::INFO] {'dataset': {'name': 'pl', 'path': './data/crossdocked_pocket10', 'split': './data/crossdocked_pocket10/split.pt'}, 'train': {'seed': 2024, 'batch_size': 2, 'num_workers': 4, 'max_steps': 20000, 'log_interval': 100, 'val_interval': 500, 'lr': 0.0002, 'weight_decay': 0.01, 'max_grad_norm': 1.0, 'device': 'cuda:0', 'logdir': './logs'}, 'esm': {'hub_name': 'esm2_t33_650M_UR50D', 'lora_rank': 8, 'lora_alpha': 16.0, 'lora_targets': ['q_proj', 'v_proj'], 'lora_layer_indices': None, 'train_lm_head': True, 'ckpt_path': None}}
+[2026-05-12 10:07:26,872::esm2_lora::INFO] step 100 loss 1.1218
+[2026-05-12 10:07:47,669::esm2_lora::INFO] step 200 loss 0.8753
+[2026-05-12 10:08:11,590::esm2_lora::INFO] step 300 loss 0.9590
+[2026-05-12 10:08:33,864::esm2_lora::INFO] step 400 loss 0.7637
+[2026-05-12 10:08:54,159::esm2_lora::INFO] step 500 loss 0.7266
+[2026-05-12 10:08:59,183::esm2_lora::INFO] val step 500 loss 1.2138 acc 0.6667
+[2026-05-12 10:09:00,821::esm2_lora::INFO] saved ./logs/esm2_lora_2026_05_12__10_06_35/checkpoints/esm2_lora_best.pt
+[2026-05-12 10:09:22,787::esm2_lora::INFO] step 600 loss 0.6302
+[2026-05-12 10:09:44,560::esm2_lora::INFO] step 700 loss 0.7046
+[2026-05-12 10:10:06,809::esm2_lora::INFO] step 800 loss 0.5501
+[2026-05-12 10:10:30,033::esm2_lora::INFO] step 900 loss 0.6427
+[2026-05-12 10:10:50,264::esm2_lora::INFO] step 1000 loss 0.5528
+[2026-05-12 10:10:55,185::esm2_lora::INFO] val step 1000 loss 1.2173 acc 0.6667
+[2026-05-12 10:11:16,491::esm2_lora::INFO] step 1100 loss 0.4815
+[2026-05-12 10:11:38,586::esm2_lora::INFO] step 1200 loss 0.5067
+[2026-05-12 10:11:59,194::esm2_lora::INFO] step 1300 loss 0.4790
+[2026-05-12 10:12:18,739::esm2_lora::INFO] step 1400 loss 0.4827
+[2026-05-12 10:12:40,446::esm2_lora::INFO] step 1500 loss 0.4006
+[2026-05-12 10:12:45,369::esm2_lora::INFO] val step 1500 loss 1.1382 acc 0.6958
+[2026-05-12 10:12:47,434::esm2_lora::INFO] saved ./logs/esm2_lora_2026_05_12__10_06_35/checkpoints/esm2_lora_best.pt
+[2026-05-12 10:13:09,120::esm2_lora::INFO] step 1600 loss 0.4528
+[2026-05-12 10:13:29,863::esm2_lora::INFO] step 1700 loss 0.4235
+[2026-05-12 10:13:52,422::esm2_lora::INFO] step 1800 loss 0.4912
+[2026-05-12 10:14:13,458::esm2_lora::INFO] step 1900 loss 0.3979
+[2026-05-12 10:14:33,995::esm2_lora::INFO] step 2000 loss 0.4154
+[2026-05-12 10:14:38,902::esm2_lora::INFO] val step 2000 loss 1.0813 acc 0.6976
+[2026-05-12 10:14:41,058::esm2_lora::INFO] saved ./logs/esm2_lora_2026_05_12__10_06_35/checkpoints/esm2_lora_best.pt
+[2026-05-12 10:15:02,891::esm2_lora::INFO] step 2100 loss 0.4636
+[2026-05-12 10:15:23,930::esm2_lora::INFO] step 2200 loss 0.3854
+[2026-05-12 10:15:45,975::esm2_lora::INFO] step 2300 loss 0.4436
+[2026-05-12 10:16:09,405::esm2_lora::INFO] step 2400 loss 0.4009
+[2026-05-12 10:16:31,641::esm2_lora::INFO] step 2500 loss 0.3413
+[2026-05-12 10:16:36,699::esm2_lora::INFO] val step 2500 loss 1.1737 acc 0.6667
+[2026-05-12 10:16:57,832::esm2_lora::INFO] step 2600 loss 0.4229
+[2026-05-12 10:17:19,956::esm2_lora::INFO] step 2700 loss 0.3386
+[2026-05-12 10:17:42,344::esm2_lora::INFO] step 2800 loss 0.3768
+[2026-05-12 10:18:02,581::esm2_lora::INFO] step 2900 loss 0.3296
+[2026-05-12 10:18:24,648::esm2_lora::INFO] step 3000 loss 0.3533
+[2026-05-12 10:18:29,653::esm2_lora::INFO] val step 3000 loss 1.0807 acc 0.6995
+[2026-05-12 10:18:31,902::esm2_lora::INFO] saved ./logs/esm2_lora_2026_05_12__10_06_35/checkpoints/esm2_lora_best.pt
+[2026-05-12 10:18:53,546::esm2_lora::INFO] step 3100 loss 0.3787
+[2026-05-12 10:19:14,735::esm2_lora::INFO] step 3200 loss 0.3539
+[2026-05-12 10:19:37,044::esm2_lora::INFO] step 3300 loss 0.4256
+[2026-05-12 10:19:58,430::esm2_lora::INFO] step 3400 loss 0.4223
+[2026-05-12 10:20:18,160::esm2_lora::INFO] step 3500 loss 0.3088
+[2026-05-12 10:20:23,249::esm2_lora::INFO] val step 3500 loss 1.1128 acc 0.6995
+[2026-05-12 10:20:46,939::esm2_lora::INFO] step 3600 loss 0.3630
+[2026-05-12 10:21:08,580::esm2_lora::INFO] step 3700 loss 0.3837
+[2026-05-12 10:21:30,057::esm2_lora::INFO] step 3800 loss 0.4131
+[2026-05-12 10:21:50,646::esm2_lora::INFO] step 3900 loss 0.2682
+[2026-05-12 10:22:11,580::esm2_lora::INFO] step 4000 loss 0.3616
+[2026-05-12 10:22:16,573::esm2_lora::INFO] val step 4000 loss 1.0834 acc 0.6976
+[2026-05-12 10:22:36,091::esm2_lora::INFO] step 4100 loss 0.3012
+[2026-05-12 10:22:57,740::esm2_lora::INFO] step 4200 loss 0.3031
+[2026-05-12 10:23:18,878::esm2_lora::INFO] step 4300 loss 0.3977
+[2026-05-12 10:23:39,888::esm2_lora::INFO] step 4400 loss 0.2715
+[2026-05-12 10:24:00,746::esm2_lora::INFO] step 4500 loss 0.2892
+[2026-05-12 10:24:05,671::esm2_lora::INFO] val step 4500 loss 1.0885 acc 0.7013
+[2026-05-12 10:24:25,980::esm2_lora::INFO] step 4600 loss 0.3083
+[2026-05-12 10:24:49,010::esm2_lora::INFO] step 4700 loss 0.2964
+[2026-05-12 10:25:10,203::esm2_lora::INFO] step 4800 loss 0.2769
+[2026-05-12 10:25:32,546::esm2_lora::INFO] step 4900 loss 0.2464
+[2026-05-12 10:25:54,119::esm2_lora::INFO] step 5000 loss 0.2562
+[2026-05-12 10:25:59,250::esm2_lora::INFO] val step 5000 loss 1.1385 acc 0.6922
+[2026-05-12 10:26:20,721::esm2_lora::INFO] step 5100 loss 0.3181
+[2026-05-12 10:26:42,496::esm2_lora::INFO] step 5200 loss 0.2590
+[2026-05-12 10:27:04,400::esm2_lora::INFO] step 5300 loss 0.3017
+[2026-05-12 10:27:26,514::esm2_lora::INFO] step 5400 loss 0.2852
+[2026-05-12 10:27:47,838::esm2_lora::INFO] step 5500 loss 0.2040
+[2026-05-12 10:27:52,982::esm2_lora::INFO] val step 5500 loss 1.1320 acc 0.6922
+[2026-05-12 10:28:13,622::esm2_lora::INFO] step 5600 loss 0.2299
+[2026-05-12 10:28:35,782::esm2_lora::INFO] step 5700 loss 0.2780
+[2026-05-12 10:28:56,839::esm2_lora::INFO] step 5800 loss 0.2246
+[2026-05-12 10:29:18,465::esm2_lora::INFO] step 5900 loss 0.3621
+[2026-05-12 10:29:41,234::esm2_lora::INFO] step 6000 loss 0.2552
+[2026-05-12 10:29:46,243::esm2_lora::INFO] val step 6000 loss 1.0375 acc 0.7031
+[2026-05-12 10:29:48,056::esm2_lora::INFO] saved ./logs/esm2_lora_2026_05_12__10_06_35/checkpoints/esm2_lora_best.pt
+[2026-05-12 10:30:10,809::esm2_lora::INFO] step 6100 loss 0.2507
+[2026-05-12 10:30:33,490::esm2_lora::INFO] step 6200 loss 0.2795
+[2026-05-12 10:30:57,047::esm2_lora::INFO] step 6300 loss 0.2454
+[2026-05-12 10:31:18,975::esm2_lora::INFO] step 6400 loss 0.2229
+[2026-05-12 10:31:41,162::esm2_lora::INFO] step 6500 loss 0.2409
+[2026-05-12 10:31:46,035::esm2_lora::INFO] val step 6500 loss 1.1232 acc 0.6976
+[2026-05-12 10:32:08,707::esm2_lora::INFO] step 6600 loss 0.3550
+[2026-05-12 10:32:31,408::esm2_lora::INFO] step 6700 loss 0.2093
+[2026-05-12 10:32:51,942::esm2_lora::INFO] step 6800 loss 0.2450
+[2026-05-12 10:33:12,560::esm2_lora::INFO] step 6900 loss 0.2161
+[2026-05-12 10:33:33,170::esm2_lora::INFO] step 7000 loss 0.2449
+[2026-05-12 10:33:38,147::esm2_lora::INFO] val step 7000 loss 1.0834 acc 0.6995
+[2026-05-12 10:34:00,049::esm2_lora::INFO] step 7100 loss 0.2169
+[2026-05-12 10:34:21,722::esm2_lora::INFO] step 7200 loss 0.2125
+[2026-05-12 10:34:42,804::esm2_lora::INFO] step 7300 loss 0.3279
+[2026-05-12 10:35:03,251::esm2_lora::INFO] step 7400 loss 0.2551
+[2026-05-12 10:35:24,145::esm2_lora::INFO] step 7500 loss 0.2405
+[2026-05-12 10:35:29,227::esm2_lora::INFO] val step 7500 loss 1.0876 acc 0.6995
+[2026-05-12 10:35:50,083::esm2_lora::INFO] step 7600 loss 0.2289
+[2026-05-12 10:36:11,971::esm2_lora::INFO] step 7700 loss 0.2410
+[2026-05-12 10:36:32,998::esm2_lora::INFO] step 7800 loss 0.2500
+[2026-05-12 10:36:55,217::esm2_lora::INFO] step 7900 loss 0.2187
+[2026-05-12 10:37:16,354::esm2_lora::INFO] step 8000 loss 0.2078
+[2026-05-12 10:37:21,255::esm2_lora::INFO] val step 8000 loss 1.0983 acc 0.7086
+[2026-05-12 10:37:43,773::esm2_lora::INFO] step 8100 loss 0.2637
+[2026-05-12 10:38:04,328::esm2_lora::INFO] step 8200 loss 0.2201
+[2026-05-12 10:38:26,700::esm2_lora::INFO] step 8300 loss 0.2700
+[2026-05-12 10:38:46,771::esm2_lora::INFO] step 8400 loss 0.2049
+[2026-05-12 10:39:09,293::esm2_lora::INFO] step 8500 loss 0.2447
+[2026-05-12 10:39:14,283::esm2_lora::INFO] val step 8500 loss 1.1113 acc 0.7067
+[2026-05-12 10:39:36,500::esm2_lora::INFO] step 8600 loss 0.2677
+[2026-05-12 10:39:57,177::esm2_lora::INFO] step 8700 loss 0.1916
+[2026-05-12 10:40:19,404::esm2_lora::INFO] step 8800 loss 0.3092
+[2026-05-12 10:40:40,498::esm2_lora::INFO] step 8900 loss 0.2009
+[2026-05-12 10:41:01,521::esm2_lora::INFO] step 9000 loss 0.1971
+[2026-05-12 10:41:06,317::esm2_lora::INFO] val step 9000 loss 1.0679 acc 0.7158
+[2026-05-12 10:41:28,146::esm2_lora::INFO] step 9100 loss 0.2627
+[2026-05-12 10:41:49,999::esm2_lora::INFO] step 9200 loss 0.2258
+[2026-05-12 10:42:10,070::esm2_lora::INFO] step 9300 loss 0.2061
+[2026-05-12 10:42:30,968::esm2_lora::INFO] step 9400 loss 0.2303
+[2026-05-12 10:42:51,003::esm2_lora::INFO] step 9500 loss 0.2039
+[2026-05-12 10:42:55,851::esm2_lora::INFO] val step 9500 loss 1.0674 acc 0.7140
+[2026-05-12 10:43:18,306::esm2_lora::INFO] step 9600 loss 0.2703
+[2026-05-12 10:43:39,759::esm2_lora::INFO] step 9700 loss 0.2218
+[2026-05-12 10:44:01,106::esm2_lora::INFO] step 9800 loss 0.2633
+[2026-05-12 10:44:23,234::esm2_lora::INFO] step 9900 loss 0.1555
+[2026-05-12 10:44:45,084::esm2_lora::INFO] step 10000 loss 0.1469
+[2026-05-12 10:44:50,062::esm2_lora::INFO] val step 10000 loss 1.0946 acc 0.7140
+[2026-05-12 10:45:13,457::esm2_lora::INFO] step 10100 loss 0.2143
+[2026-05-12 10:45:33,370::esm2_lora::INFO] step 10200 loss 0.1820
+[2026-05-12 10:45:54,912::esm2_lora::INFO] step 10300 loss 0.1856
+[2026-05-12 10:46:16,553::esm2_lora::INFO] step 10400 loss 0.2089
+[2026-05-12 10:46:36,652::esm2_lora::INFO] step 10500 loss 0.1973
+[2026-05-12 10:46:41,552::esm2_lora::INFO] val step 10500 loss 1.1058 acc 0.7086
+[2026-05-12 10:47:05,244::esm2_lora::INFO] step 10600 loss 0.2032
+[2026-05-12 10:47:25,789::esm2_lora::INFO] step 10700 loss 0.2202
+[2026-05-12 10:47:46,238::esm2_lora::INFO] step 10800 loss 0.2398
+[2026-05-12 10:48:07,236::esm2_lora::INFO] step 10900 loss 0.2335
+[2026-05-12 10:48:27,839::esm2_lora::INFO] step 11000 loss 0.2564
+[2026-05-12 10:48:32,852::esm2_lora::INFO] val step 11000 loss 1.0712 acc 0.7031
+[2026-05-12 10:48:53,730::esm2_lora::INFO] step 11100 loss 0.1620
+[2026-05-12 10:49:13,998::esm2_lora::INFO] step 11200 loss 0.2561
+[2026-05-12 10:49:34,451::esm2_lora::INFO] step 11300 loss 0.1835
+[2026-05-12 10:49:54,725::esm2_lora::INFO] step 11400 loss 0.1618
+[2026-05-12 10:50:16,496::esm2_lora::INFO] step 11500 loss 0.2507
+[2026-05-12 10:50:21,383::esm2_lora::INFO] val step 11500 loss 1.0937 acc 0.7013
+[2026-05-12 10:50:41,085::esm2_lora::INFO] step 11600 loss 0.2674
+[2026-05-12 10:51:02,312::esm2_lora::INFO] step 11700 loss 0.2510
+[2026-05-12 10:51:24,199::esm2_lora::INFO] step 11800 loss 0.1650
+[2026-05-12 10:51:45,254::esm2_lora::INFO] step 11900 loss 0.2337
+[2026-05-12 10:52:06,713::esm2_lora::INFO] step 12000 loss 0.2018
+[2026-05-12 10:52:11,603::esm2_lora::INFO] val step 12000 loss 1.0739 acc 0.7067
+[2026-05-12 10:52:32,853::esm2_lora::INFO] step 12100 loss 0.2336
+[2026-05-12 10:52:55,130::esm2_lora::INFO] step 12200 loss 0.1441
+[2026-05-12 10:53:17,207::esm2_lora::INFO] step 12300 loss 0.1593
+[2026-05-12 10:53:38,128::esm2_lora::INFO] step 12400 loss 0.1970
+[2026-05-12 10:53:59,915::esm2_lora::INFO] step 12500 loss 0.1551
+[2026-05-12 10:54:04,757::esm2_lora::INFO] val step 12500 loss 1.0887 acc 0.7104
+[2026-05-12 10:54:27,039::esm2_lora::INFO] step 12600 loss 0.2189
+[2026-05-12 10:54:48,062::esm2_lora::INFO] step 12700 loss 0.2321
+[2026-05-12 10:55:09,171::esm2_lora::INFO] step 12800 loss 0.2294
+[2026-05-12 10:55:30,433::esm2_lora::INFO] step 12900 loss 0.1976
+[2026-05-12 10:55:50,452::esm2_lora::INFO] step 13000 loss 0.2840
+[2026-05-12 10:55:55,352::esm2_lora::INFO] val step 13000 loss 1.0851 acc 0.7049
+[2026-05-12 10:56:14,635::esm2_lora::INFO] step 13100 loss 0.1781
+[2026-05-12 10:56:35,089::esm2_lora::INFO] step 13200 loss 0.1522
+[2026-05-12 10:56:55,443::esm2_lora::INFO] step 13300 loss 0.1806
+[2026-05-12 10:57:16,016::esm2_lora::INFO] step 13400 loss 0.2117
+[2026-05-12 10:57:38,231::esm2_lora::INFO] step 13500 loss 0.2074
+[2026-05-12 10:57:43,235::esm2_lora::INFO] val step 13500 loss 1.1015 acc 0.6922
+[2026-05-12 10:58:04,230::esm2_lora::INFO] step 13600 loss 0.2055
+[2026-05-12 10:58:25,290::esm2_lora::INFO] step 13700 loss 0.1514
+[2026-05-12 10:58:45,693::esm2_lora::INFO] step 13800 loss 0.2100
+[2026-05-12 10:59:07,121::esm2_lora::INFO] step 13900 loss 0.1999
+[2026-05-12 10:59:26,930::esm2_lora::INFO] step 14000 loss 0.2133
+[2026-05-12 10:59:31,840::esm2_lora::INFO] val step 14000 loss 1.1316 acc 0.7231
+[2026-05-12 10:59:52,731::esm2_lora::INFO] step 14100 loss 0.1944
+[2026-05-12 11:00:14,300::esm2_lora::INFO] step 14200 loss 0.1662
+[2026-05-12 11:00:34,753::esm2_lora::INFO] step 14300 loss 0.1450
+[2026-05-12 11:00:55,507::esm2_lora::INFO] step 14400 loss 0.1912
+[2026-05-12 11:01:17,049::esm2_lora::INFO] step 14500 loss 0.1433
+[2026-05-12 11:01:21,890::esm2_lora::INFO] val step 14500 loss 1.1255 acc 0.7195
+[2026-05-12 11:01:42,296::esm2_lora::INFO] step 14600 loss 0.1703
+[2026-05-12 11:02:05,366::esm2_lora::INFO] step 14700 loss 0.1978
+[2026-05-12 11:02:26,167::esm2_lora::INFO] step 14800 loss 0.2128
+[2026-05-12 11:02:46,909::esm2_lora::INFO] step 14900 loss 0.1550
